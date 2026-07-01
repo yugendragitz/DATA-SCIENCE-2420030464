@@ -1,36 +1,34 @@
-# Data Science & Sport Performance Portfolio
+# AthleteX - AI Sport Performance Analysis Dashboard
 
-Welcome to my Data Science and Sport Performance Analysis repository. This repository showcases my academic data science work, certifications, and a fully interactive, production-deployed web application.
+A modern, highly interactive, and beautiful web application for analyzing athletic biometrics and performance metrics across 10 different sports.
 
----
+👉 **[Live App Link: ds-project-dun.vercel.app](https://ds-project-dun.vercel.app/)**
 
-## 🚀 Live Project: AthleteX Performance Dashboard
+## 🏆 Key Features
 
-The **AthleteX Sport Performance Analysis** application is fully deployed and available live:
+- **Multi-Sport Profiles:** Complete telemetry tracking for Football, Cricket, Basketball, Swimming, Boxing, Athletics, Kabaddi, Badminton, Table Tennis, and Volleyball.
+- **Biometric Analytics:** Interactive charts tracking Speed, Acceleration, Power, Endurance, Agility, and Recovery using Recharts.
+- **AI Coach Insights:** Simulated AI Coaching assistant offering personalized athletic recommendations and training feedback.
+- **Premium Glassmorphism Design:** Vibrant, responsive layout with smooth page transition animations using Framer Motion and modern design palettes.
 
-👉 **[Live Demo: ds-project-dun.vercel.app](https://ds-project-dun.vercel.app/)**
+## 🛠️ Tech Stack
 
-### Key Features:
-- **Interactive Dashboard:** Complete performance telemetry for 10 sports (Football, Cricket, Basketball, Swimming, Athletics, etc.).
-- **Rich Analytics & Visualizations:** Interactive charts powered by Recharts tracking speed, endurance, agility, and recovery metrics.
-- **Modern Premium Design:** Custom dark-mode interface designed with glassmorphism aesthetics, responsive layouts, and smooth animations using Framer Motion.
-- **Location:** The complete frontend source code is located in the [DS-Project-main](./DS-Project-main) directory.
+- **Framework:** React + Vite
+- **Styling:** CSS Variables + Glassmorphism
+- **Animations:** Framer Motion
+- **Charts:** Recharts
+- **Icons:** Lucide React
 
----
+## 🚀 Running Locally
 
-## 🧪 Data Science Lab Programs
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-The core of my data science analysis work is stored in the root directory:
+2. Start the local development server:
+   ```bash
+   npm run dev
+   ```
 
-📄 **[DS-LAB-PROGRAMS.ipynb](./DS-LAB-PROGRAMS.ipynb)**
-- Contains comprehensive data processing, analysis, visualization, and machine learning models implemented in Python.
-
----
-
-## 🏆 Certifications
-
-Professional credentials obtained in the field of Python, Data Science, and Machine Learning:
-
-📂 **[DS-CERTIFICATIONS](./DS-CERTIFICATIONS)**
-- **Python for Data Science** (Infosys)
-- **Explore Machine Learning Using Python**
+3. Open `http://localhost:5173` in your browser.
